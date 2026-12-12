@@ -2,9 +2,10 @@
   "versionName": "2.6.7-finals-layouts",
   "versionCode": 224,
   "packageName": "com.opencloudgaming.opennow.custom",
+  "fileName": "OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
   "apkFile": "OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
   "apkSizeBytes": 96778162,
   "sha256": "4039bbb45696c37c3cb75b99b8e50646471cbc5f1785e543537f92946d683361",
-  "downloadUrl": "https://github.com/isaidj/opennow-custom-android/raw/releases/v2.6.7-layouts-pack/OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
   "notes": "THE FINALS (2/3/4 dedos KB+M + 2 dedos Gamepad con Arrastre->Stick Der. y Aim Assist real), joystick dinamico izquierdo estilo Minecraft, zona de camara derecha despejada, World of Warcraft: Forever (camara RMB-drag) y The Witcher 3: Wild Hunt."
 }
