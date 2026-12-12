@@ -1,11 +1,11 @@
 {
-  "versionName": "2.6.7-finals-layouts",
-  "versionCode": 224,
+  "versionName": "2.6.8-auto-updater",
+  "versionCode": 225,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
-  "apkFile": "OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
-  "apkSizeBytes": 96778162,
-  "sha256": "4039bbb45696c37c3cb75b99b8e50646471cbc5f1785e543537f92946d683361",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/OpenNOW-Custom-2.6.7-Layouts-Pack.apk",
-  "notes": "THE FINALS (2/3/4 dedos KB+M + 2 dedos Gamepad con Arrastre->Stick Der. y Aim Assist real), joystick dinamico izquierdo estilo Minecraft, zona de camara derecha despejada, World of Warcraft: Forever (camara RMB-drag) y The Witcher 3: Wild Hunt."
+  "fileName": "OpenNOW-Custom-2.6.8-AutoUpdater.apk",
+  "apkFile": "OpenNOW-Custom-2.6.8-AutoUpdater.apk",
+  "apkSizeBytes": 96779050,
+  "sha256": "5a972aa40a815726baffd232f8d84983b450acdd89b62a7fac0520265a5de059",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/OpenNOW-Custom-2.6.8-AutoUpdater.apk",
+  "notes": "Auto-actualizador integrado dentro de la app (descarga + verificacion SHA-256 + instalador nativo) + THE FINALS (2/3/4 dedos KB+M y 2 dedos Gamepad con Arrastre->Stick Der. y Aim Assist real), joystick dinamico estilo Minecraft, zona de camara derecha despejada, WoW Forever (RMB-drag) y The Witcher 3."
 }
