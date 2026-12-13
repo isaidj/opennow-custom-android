@@ -1,11 +1,11 @@
 {
-  "versionName": "2.6.8-auto-updater",
-  "versionCode": 225,
+  "versionName": "2.6.9-valkyr-play",
+  "versionCode": 226,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "OpenNOW-Custom-2.6.8-AutoUpdater.apk",
-  "apkFile": "OpenNOW-Custom-2.6.8-AutoUpdater.apk",
-  "apkSizeBytes": 96779050,
-  "sha256": "5a972aa40a815726baffd232f8d84983b450acdd89b62a7fac0520265a5de059",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/OpenNOW-Custom-2.6.8-AutoUpdater.apk",
-  "notes": "Auto-actualizador integrado dentro de la app (descarga + verificacion SHA-256 + instalador nativo) + THE FINALS (2/3/4 dedos KB+M y 2 dedos Gamepad con Arrastre->Stick Der. y Aim Assist real), joystick dinamico estilo Minecraft, zona de camara derecha despejada, WoW Forever (RMB-drag) y The Witcher 3."
+  "fileName": "Valkyr-Play-2.6.9-Android.apk",
+  "apkFile": "Valkyr-Play-2.6.9-Android.apk",
+  "apkSizeBytes": 96663130,
+  "sha256": "b3504cefd79f5d28c3b1ef13a7228b53aea5c18c3805d6b4ecc4b7d86d5b073d",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.6.9-Android.apk",
+  "notes": "Rebranding completo a Valkyr Play con el nuevo logo VP Esports Cinetico (#4) en launcher, encabezado interno y banner TV + actualizador integrado dentro de la app + layouts de THE FINALS (2/3/4 dedos y Gamepad Drag->Stick Aim Assist), WoW Forever y The Witcher 3."
 }
