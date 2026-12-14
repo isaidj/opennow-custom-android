@@ -1,11 +1,11 @@
 {
-  "versionName": "2.7.2-valkyr-play",
-  "versionCode": 229,
+  "versionName": "2.7.3-valkyr-play",
+  "versionCode": 230,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.7.2-Android.apk",
-  "apkFile": "Valkyr-Play-2.7.2-Android.apk",
+  "fileName": "Valkyr-Play-2.7.3-Android.apk",
+  "apkFile": "Valkyr-Play-2.7.3-Android.apk",
   "apkSizeBytes": 96736202,
-  "sha256": "fa791dbe13ce10f57bdec08631aac710003cd7733033b8a67ddc3f87ac99ab02",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.2-Android.apk",
-  "notes": "Valkyr Play v2.7.2: Nuevo Estudio Visual de Diseños Tactiles y Perfiles a pantalla completa (con vista previa grafica en vivo de cada layout, etiquetas de caracteristicas y cambio entre Vista Combate / Vista Menu INV antes de aplicar). En Path of Exile 2: barra superior de utilidades movida a la izquierda para dejar el minimapa 100% libre y boton VIEW corregido con icono de Inventario (toque = Inventario, mantener = Rueda radial)."
+  "sha256": "9209549b4c68d8d830a06e5a111527da61ab48ea4c97094939dcf70e47edcac7",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.3-Android.apk",
+  "notes": "Valkyr Play v2.7.3: Arquitectura de aislamiento estricto por juego. Cada juego ahora es 100% autonomo (modo mando/teclado, tipo de apuntado ARPG/Arrastre/Clasico, raton tactil y botones propios) sin contaminar nunca el perfil global ni otros juegos como Valheim. Ademas, editar controles dentro de un juego crea automaticamente su perfil propio, se auto-repara la configuracion global heredada de v2.7.0-v2.7.2 al iniciar y se eliminan insignias duplicadas o etiquetas extra1/extra2."
 }
