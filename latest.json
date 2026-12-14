@@ -1,11 +1,11 @@
 {
-  "versionName": "2.7.3-valkyr-play",
-  "versionCode": 230,
+  "versionName": "2.8.0-valkyr-play",
+  "versionCode": 231,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.7.3-Android.apk",
-  "apkFile": "Valkyr-Play-2.7.3-Android.apk",
-  "apkSizeBytes": 96736202,
-  "sha256": "9209549b4c68d8d830a06e5a111527da61ab48ea4c97094939dcf70e47edcac7",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.3-Android.apk",
-  "notes": "Valkyr Play v2.7.3: Arquitectura de aislamiento estricto por juego. Cada juego ahora es 100% autonomo (modo mando/teclado, tipo de apuntado ARPG/Arrastre/Clasico, raton tactil y botones propios) sin contaminar nunca el perfil global ni otros juegos como Valheim. Ademas, editar controles dentro de un juego crea automaticamente su perfil propio, se auto-repara la configuracion global heredada de v2.7.0-v2.7.2 al iniciar y se eliminan insignias duplicadas o etiquetas extra1/extra2."
+  "fileName": "Valkyr-Play-2.8.0-Android.apk",
+  "apkFile": "Valkyr-Play-2.8.0-Android.apk",
+  "apkSizeBytes": 96785354,
+  "sha256": "eaa726cd32ece46332ce3746563bc6ece662e1691bac5a67f06a7855a9b71a42",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.0-Android.apk",
+  "notes": "Valkyr Play v2.8.0: Presentamos Valkyr Duo — comparte tu partida de GeForce NOW en tiempo real (WebRTC + respaldo WSS) con codigo de sala de 6 caracteres o enlace directo. Incluye modos Relevo (pasa el mando), Copiloto (dos mandos en uno) y Jugador 2, boton Pedir mando, boton de panico Salvame, etiquetas de personaje/turno, puntero laser para senalar en pantalla, modo Solo Mando y acceso como Invitado SIN necesitar cuenta de GeForce NOW (con mando Bluetooth/USB o controles tactiles Xbox)."
 }

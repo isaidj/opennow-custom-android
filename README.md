@@ -1,17 +1,25 @@
 # Valkyr Play (Android)
 
-Cliente personalizado de GeForce NOW para Android (`com.opencloudgaming.opennow.custom`) basado en OpenNOW, con identidad **Valkyr Play**, motor táctil avanzado por juego, VSync adaptable a 120 Hz y **actualizador integrado dentro de la app**.
+Cliente personalizado de GeForce NOW para Android (`com.opencloudgaming.opennow.custom`) basado en OpenNOW, con identidad **Valkyr Play**, **Valkyr Duo** (juego compartido en vivo), motor táctil avanzado por juego, VSync adaptable a 120 Hz y **actualizador integrado dentro de la app**.
 
-## Última versión: `v2.7.3-valkyr-play` (`versionCode: 230`)
+## Última versión: `v2.8.0-valkyr-play` (`versionCode: 231`)
 
-- **APK firmado (universal):** [`Valkyr-Play-2.7.3-Android.apk`](./Valkyr-Play-2.7.3-Android.apk) (92.3 MiB)
-- **SHA-256:** `9209549b4c68d8d830a06e5a111527da61ab48ea4c97094939dcf70e47edcac7`
-- **Auto-actualización:** Si ya tienes `v2.6.8`–`v2.7.2` instalada, abre la app y te avisará automáticamente para descargar e instalar `v2.7.3-valkyr-play` con verificación SHA-256 sin perder sesión ni layouts.
+- **APK firmado (universal):** [`Valkyr-Play-2.8.0-Android.apk`](./Valkyr-Play-2.8.0-Android.apk) (92.3 MiB)
+- **SHA-256:** `eaa726cd32ece46332ce3746563bc6ece662e1691bac5a67f06a7855a9b71a42`
+- **Auto-actualización:** Si ya tienes `v2.6.8`–`v2.7.3` instalada, abre la app y te avisará automáticamente para descargar e instalar `v2.8.0-valkyr-play` con verificación SHA-256 sin perder sesión ni layouts.
 
-### Novedades de `v2.7.3-valkyr-play`
-- **Aislamiento estricto por juego (arquitectura escalable):**
-  - Cada diseño guardado por juego (`GameTouchLayout`) es ahora **100% autónomo**: controla su propio modo de entrada (`Mando` vs. `Teclado + Ratón`), `aimMode` (`Rueda ARPG`, `Arrastre → Stick Der.`, `Clásico`), `joystickMode`, ratón táctil, botones y tema **sin escribir ni contaminar nunca el perfil global `androidTouch`**.
-  - Abrir *Path of Exile 2*, *THE FINALS*, *WoW* o *The Witcher 3* ya **nunca afecta** a juegos sin perfil propio como **Valheim** o cualquier otro juego de tu biblioteca.
-  - Si modificas controles o aplicas una plantilla estando dentro de un juego que usaba el diseño predeterminado, Valkyr Play **crea automáticamente un perfil aislado para ese juego** manteniendo limpio el predeterminado global.
-  - **Auto-reparación única al actualizar:** limpia automáticamente el perfil global que había quedado con la Rueda ARPG de PoE 2 en `v2.7.0`–`v2.7.2`, devolviendo de inmediato el mando estándar a Valheim y demás juegos mientras conserva intacto el perfil de PoE 2.
-- **Corrección visual:** eliminadas las insignias duplicadas (`A`+`A`, `RB`+`RB`) y los textos internos `extra1`/`extra2` cuando un botón no usa íconos personalizados.
+### Novedades de `v2.8.0-valkyr-play` — **Valkyr Duo**
+- **Invitado sin cuenta de GeForce NOW:** Nuevo botón **💜 Unirse con Valkyr Duo (sin cuenta GFN)** desde la pantalla inicial (y en Ajustes Generales). Solo pega el enlace `/join/<CÓDIGO>` o ingresa el código de 6 caracteres para ver la partida por WebRTC con audio y controlar el juego desde Android con mando Bluetooth/USB o el gamepad táctil Xbox integrado.
+- **Host completo desde Android:** Nuevo botón **💜 Valkyr Duo** dentro del stream para abrir una sala, compartir el enlace por WhatsApp con el menú nativo de Android y retransmitir tu video por WebRTC al invitado.
+- **3 modos de juego compartido:**
+  - **Relevo (Pasa el mando):** Un jugador controla a la vez; ideal para *Detroit: Become Human* o *Resident Evil 2*.
+  - **Copiloto:** Ambos mandos se fusionan en el Jugador 1 (puedes ayudarla en tiempo real en jefes o persecuciones).
+  - **Jugador 2:** El invitado entra como segundo mando para juegos cooperativos locales (*It Takes Two*, *Overcooked*, etc.).
+- **Mecánicas diseñadas para jugar en pareja:**
+  - **✋ Pedir mando** con notificación interactiva para aceptar o rechazar en el Host.
+  - **🆘 ¡Sálvame! (Botón de Pánico):** Devuelve el control instantáneamente al Host en momentos tensos.
+  - **Etiquetas de personaje y turno** (ej. *Connor* / *Kara* / *Markus*).
+  - **👆 Puntero Láser / Ping** para señalar objetos o puertas en pantalla sin quitar el mando.
+  - **Modo Solo Mando** para usar Valkyr Duo junto a Discord si prefieres ver el video allí.
+  - **Seguridad:** Guardián de desconexión automática (1.5 s) y filtro de atajos peligrosos.
+- **Compatibilidad LAN directa:** Activado soporte de tráfico local (`ws://<IP-LAN>:47820`) para conectar directo a tu Mac en la misma red o por Tailscale.
