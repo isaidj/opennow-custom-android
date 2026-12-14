@@ -1,11 +1,11 @@
 {
-  "versionName": "2.7.0-valkyr-play",
-  "versionCode": 227,
+  "versionName": "2.7.1-valkyr-play",
+  "versionCode": 228,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.7.0-Android.apk",
-  "apkFile": "Valkyr-Play-2.7.0-Android.apk",
-  "apkSizeBytes": 96684618,
-  "sha256": "357bb803dabff0f56fb51cd9ee1e5c828902e13f1c25154e73dec1de4457ba99",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.0-Android.apk",
-  "notes": "Valkyr Play v2.7.0: Nuevo motor tactil ARPG dinamico (Rueda ARPG estilo Diablo Immortal) para Path of Exile 2 con abanico de habilidades, apuntado radial 360 grados al arrastrar cualquier habilidad, auto-apuntado en toque rapido, boton SET 2 toggle con indicador dorado de Barra 2, frascos Vida/Mana dedicados y preset alternativo WASD + Teclado. Ademas agrega selector VSync (Adaptable / Activado / Desactivado) y bloqueo Surface.setFrameRate para pantallas 120 Hz."
+  "fileName": "Valkyr-Play-2.7.1-Android.apk",
+  "apkFile": "Valkyr-Play-2.7.1-Android.apk",
+  "apkSizeBytes": 96703570,
+  "sha256": "4aa0cdb509d4d396008a48e045a362672a3dddd3f1a15f18b517ac7188d03a51",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.1-Android.apk",
+  "notes": "Valkyr Play v2.7.1: Insignias Xbox a color en cada boton (A verde, X azul, Y amarillo, B rojo, RB/RT/LB/LT, L3/R3, VIEW/MENU y D-Pad) + selector de estilo en ajustes (Icono + boton Xbox / Solo boton Xbox / Solo icono). En Path of Exile 2: etiquetas LT+ dinamicas en Barra 2, frascos Vida y Mana elevados sobre la barra de habilidades sin tapar RB/RT, abanico derecho ajustado para ver el orbe de Mana y las misiones, Portal corregido en D-Pad Arriba, boton L3 Comparar y nuevo Modo Menu / Inventario en 1 toque (INV / UI) con cruceta completa, pestanas LB/RB, A/X/Y/B rotulados y mini-pad RS Scroll."
 }

@@ -2,13 +2,17 @@
 
 Cliente personalizado de GeForce NOW para Android (`com.opencloudgaming.opennow.custom`) basado en OpenNOW, con identidad **Valkyr Play**, motor táctil avanzado por juego, VSync adaptable a 120 Hz y **actualizador integrado dentro de la app**.
 
-## Última versión: `v2.7.0-valkyr-play` (`versionCode: 227`)
+## Última versión: `v2.7.1-valkyr-play` (`versionCode: 228`)
 
-- **APK firmado (universal):** [`Valkyr-Play-2.7.0-Android.apk`](./Valkyr-Play-2.7.0-Android.apk) (92.2 MiB)
-- **SHA-256:** `357bb803dabff0f56fb51cd9ee1e5c828902e13f1c25154e73dec1de4457ba99`
-- **Auto-actualización:** Si ya tienes `v2.6.8` o `v2.6.9` instalada, abre la app y te avisará automáticamente para descargar e instalar `v2.7.0-valkyr-play` con verificación SHA-256 sin perder sesión ni layouts.
+- **APK firmado (universal):** [`Valkyr-Play-2.7.1-Android.apk`](./Valkyr-Play-2.7.1-Android.apk) (92.2 MiB)
+- **SHA-256:** `4aa0cdb509d4d396008a48e045a362672a3dddd3f1a15f18b517ac7188d03a51`
+- **Auto-actualización:** Si ya tienes `v2.6.8`, `v2.6.9` o `v2.7.0` instalada, abre la app y te avisará automáticamente para descargar e instalar `v2.7.1-valkyr-play` con verificación SHA-256 sin perder sesión ni layouts.
 
-### Novedades de `v2.7.0-valkyr-play`
-- **Path of Exile 2 · Motor táctil ARPG Dinámico (`Rueda ARPG`):** HUD diseñado específicamente estilo *Diablo Immortal / Torchlight Infinite* con stick dinámico izquierdo (44% × 82%), abanico curvo de habilidades (`RB`, `X`, `Y`, `RT`, `A`, `LB`) donde **tocar rápido** usa el auto-apuntado inteligente de PoE 2 y **mantener + arrastrar 360°** apunta manualmente con el Stick Derecho mostrando un anillo direccional en vivo; además incluye **Esquivar / Mantener para Correr (`B`)**, botón toggle **`SET 2` (`LT`)** que ilumina las habilidades con insignia dorada de Barra 2, frascos **Vida (rojo)** y **Maná (azul)** dedicados, barra superior compacta (Mapa, Rueda, Portal, Fijar, Menú) y centro despejado con tap táctil libre para inventario/pasivas. Incluye también un preset alternativo **WASD + Teclado ARPG**.
-- **VSync / Cadencia de fotogramas (`Adaptable` / `Activado` / `Desactivado`) + `Surface.setFrameRate`:** nuevo modo `Adaptable` en Ajustes › Transmisión › Vídeo que mantiene cadencia fluida en fotogramas estables y presenta de inmediato los fotogramas tardíos para eliminar micro-tirones, más bloqueo nativo de tasa de refresco en pantallas LTPO de 120 Hz.
-- **Layouts curados incluidos:** **Path of Exile 2 (2)**, **THE FINALS (4)**, **World of Warcraft: Forever (2)** y **The Witcher 3: Wild Hunt (2)**.
+### Novedades de `v2.7.1-valkyr-play`
+- **Insignias Xbox a color en botones de mando + selector de estilo:** cada botón con ícono muestra ahora su botón real de mando en una píldora inferior con los colores oficiales (`A` verde, `X` azul, `Y` amarillo, `B` rojo, `RB`/`RT`/`LB`/`LT`, `L3`/`R3`, `VIEW`/`MENU`, `▲`/`▼`/`◀`/`▶`). Configurable en Ajustes › Controles táctiles › **Insignia de botón de mando** (`Ícono + botón Xbox`, `Solo botón Xbox` o `Solo ícono`).
+- **Path of Exile 2 · Mejoras de HUD y legibilidad:**
+  - **Indicadores `LT+` dinámicos:** el botón de barra secundaria muestra `LT · SET 2 / LT · BAR 2` y al activarlo todas las habilidades y frascos pasan a mostrar `LT+RB`, `LT+A`, `LT+X`, `LT+Y`, `LT+RT`, `LT+LB`, `LT+◀` y `LT+▶`.
+  - **Sin solapamientos con el HUD de PoE 2:** `Vida (◀)` y `Maná (▶)` ahora están elevados sobre la barra inferior de habilidades (dejando `RB`/`RT` y cooldowns 100% visibles), y el abanico derecho se compactó para dejar más visible el orbe azul de Maná y la lista de misiones.
+  - **Portal corregido en `D-Pad ↑` (`▲`) + botón `L3` (Comparar)** añadidos en la barra superior derecha (sin mover su posición).
+  - **Modo Menú / Inventario en 1 toque (`INV / UI`):** alterna al instante a un panel de menús con cruceta D-Pad completa, pestañas `LB`/`RB`, `LT`, `L3 Comparar`, botones `A/X/Y/B` con color y acción (`Aceptar`, `Usar`, `Alijo`, `Cerrar`) y mini-pad **`RS · Scroll`** para leer descripciones y pasivas con el centro 100% despejado.
+- **Migración automática:** las instalaciones existentes de PoE 2 en `v2.7.0` se actualizan automáticamente al nuevo preset `v2` conservando cualquier layout personalizado del usuario.
