@@ -1,11 +1,11 @@
 {
-  "versionName": "2.7.1-valkyr-play",
-  "versionCode": 228,
+  "versionName": "2.7.2-valkyr-play",
+  "versionCode": 229,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.7.1-Android.apk",
-  "apkFile": "Valkyr-Play-2.7.1-Android.apk",
-  "apkSizeBytes": 96703570,
-  "sha256": "4aa0cdb509d4d396008a48e045a362672a3dddd3f1a15f18b517ac7188d03a51",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.1-Android.apk",
-  "notes": "Valkyr Play v2.7.1: Insignias Xbox a color en cada boton (A verde, X azul, Y amarillo, B rojo, RB/RT/LB/LT, L3/R3, VIEW/MENU y D-Pad) + selector de estilo en ajustes (Icono + boton Xbox / Solo boton Xbox / Solo icono). En Path of Exile 2: etiquetas LT+ dinamicas en Barra 2, frascos Vida y Mana elevados sobre la barra de habilidades sin tapar RB/RT, abanico derecho ajustado para ver el orbe de Mana y las misiones, Portal corregido en D-Pad Arriba, boton L3 Comparar y nuevo Modo Menu / Inventario en 1 toque (INV / UI) con cruceta completa, pestanas LB/RB, A/X/Y/B rotulados y mini-pad RS Scroll."
+  "fileName": "Valkyr-Play-2.7.2-Android.apk",
+  "apkFile": "Valkyr-Play-2.7.2-Android.apk",
+  "apkSizeBytes": 96736202,
+  "sha256": "fa791dbe13ce10f57bdec08631aac710003cd7733033b8a67ddc3f87ac99ab02",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.7.2-Android.apk",
+  "notes": "Valkyr Play v2.7.2: Nuevo Estudio Visual de Diseños Tactiles y Perfiles a pantalla completa (con vista previa grafica en vivo de cada layout, etiquetas de caracteristicas y cambio entre Vista Combate / Vista Menu INV antes de aplicar). En Path of Exile 2: barra superior de utilidades movida a la izquierda para dejar el minimapa 100% libre y boton VIEW corregido con icono de Inventario (toque = Inventario, mantener = Rueda radial)."
 }
