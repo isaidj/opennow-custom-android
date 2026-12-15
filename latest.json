@@ -1,11 +1,11 @@
 {
-  "versionName": "2.8.0-valkyr-play",
-  "versionCode": 231,
+  "versionName": "2.8.1-valkyr-play",
+  "versionCode": 232,
   "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.8.0-Android.apk",
-  "apkFile": "Valkyr-Play-2.8.0-Android.apk",
-  "apkSizeBytes": 96785354,
-  "sha256": "eaa726cd32ece46332ce3746563bc6ece662e1691bac5a67f06a7855a9b71a42",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.0-Android.apk",
-  "notes": "Valkyr Play v2.8.0: Presentamos Valkyr Duo — comparte tu partida de GeForce NOW en tiempo real (WebRTC + respaldo WSS) con codigo de sala de 6 caracteres o enlace directo. Incluye modos Relevo (pasa el mando), Copiloto (dos mandos en uno) y Jugador 2, boton Pedir mando, boton de panico Salvame, etiquetas de personaje/turno, puntero laser para senalar en pantalla, modo Solo Mando y acceso como Invitado SIN necesitar cuenta de GeForce NOW (con mando Bluetooth/USB o controles tactiles Xbox)."
+  "fileName": "Valkyr-Play-2.8.1-Android.apk",
+  "apkFile": "Valkyr-Play-2.8.1-Android.apk",
+  "apkSizeBytes": 96801762,
+  "sha256": "4b31b6927e43d4043da10e5f088872ee8c72c6ba565286ed429b83c4b0654751",
+  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.1-Android.apk",
+  "notes": "Valkyr Play v2.8.1: Rediseño accesible de Valkyr Duo. Nuevo icono limpio de 2 jugadores directo arriba en la barra de Inicio (sin corazones ni emojis), pantalla de Invitado simplificada con codigo de 6 letras, boton Pegar enlace (lee mensajes completos de WhatsApp y guarda el servidor automaticamente), boton Escanear QR con camara ML Kit, codigo QR escaneable en la sala del Anfitrion y enlaces directos valkyrplay://duo/."
 }
