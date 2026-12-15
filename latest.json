@@ -1,8 +1,8 @@
 {
-  "versionCode": 233,
-  "versionName": "2.8.2-valkyr-play",
-  "apkUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.2-Android.apk",
-  "sha256": "f9dc10bde5269167a0fbf72b0f40b331634161ca2c79897191d438d11cebb0f4",
-  "sizeBytes": 96801766,
-  "notes": "Valkyr Play v2.8.2: decodificador por hardware completo (H.265/HEVC, AV1 y H.264) en Valkyr Duo, diagnóstico real de conexión P2P/ICE en pantalla, botón rápido de Modo Solo Mando y limpieza de opciones de partida."
+  "versionCode": 234,
+  "versionName": "2.8.3-valkyr-play",
+  "apkUrl": "https://github.com/isaidj/valkyr-play-android/releases/download/v2.8.3-valkyr-play/Valkyr-Play-2.8.3-Android.apk",
+  "sha256": "13d95d638b138c6e98dfc63f21841b2b05476ea4702df8a3749e46f5226f69e1",
+  "sizeBytes": 96826294,
+  "notes": "Valkyr Play v2.8.3: en Valkyr Duo el mando viaja por un canal rápido que no espera reenvíos, así que las pérdidas de Wi-Fi ya no frenan los botones. Desde esta versión las actualizaciones llegan desde el repositorio valkyr-play-android."
 }
