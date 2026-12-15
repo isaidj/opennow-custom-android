@@ -1,11 +1,8 @@
 {
-  "versionName": "2.8.1-valkyr-play",
-  "versionCode": 232,
-  "packageName": "com.opencloudgaming.opennow.custom",
-  "fileName": "Valkyr-Play-2.8.1-Android.apk",
-  "apkFile": "Valkyr-Play-2.8.1-Android.apk",
-  "apkSizeBytes": 96801762,
-  "sha256": "4b31b6927e43d4043da10e5f088872ee8c72c6ba565286ed429b83c4b0654751",
-  "downloadUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.1-Android.apk",
-  "notes": "Valkyr Play v2.8.1: Rediseño accesible de Valkyr Duo. Nuevo icono limpio de 2 jugadores directo arriba en la barra de Inicio (sin corazones ni emojis), pantalla de Invitado simplificada con codigo de 6 letras, boton Pegar enlace (lee mensajes completos de WhatsApp y guarda el servidor automaticamente), boton Escanear QR con camara ML Kit, codigo QR escaneable en la sala del Anfitrion y enlaces directos valkyrplay://duo/."
+  "versionCode": 233,
+  "versionName": "2.8.2-valkyr-play",
+  "apkUrl": "https://raw.githubusercontent.com/isaidj/opennow-custom-android/main/Valkyr-Play-2.8.2-Android.apk",
+  "sha256": "f9dc10bde5269167a0fbf72b0f40b331634161ca2c79897191d438d11cebb0f4",
+  "sizeBytes": 96801766,
+  "notes": "Valkyr Play v2.8.2: decodificador por hardware completo (H.265/HEVC, AV1 y H.264) en Valkyr Duo, diagnóstico real de conexión P2P/ICE en pantalla, botón rápido de Modo Solo Mando y limpieza de opciones de partida."
 }
